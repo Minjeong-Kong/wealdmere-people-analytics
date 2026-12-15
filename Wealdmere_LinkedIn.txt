@@ -1,9 +1,10 @@
 A reason to join.
 A reason to stay.
+What makes people join a company, and what gives them a reason to stay?
 
-Before I accept a retail job, I want to know what a busy Saturday will look like. Once I’m on the team, I want to know what I can learn and where it could take me.
+For December’s DataDNA challenge, I analysed 33 months of workforce data from Wealdmere Group, a fictional UK retailer.
 
-What surprised me in Wealdmere’s data was how quickly that second question came up.
+What surprised me most was how early career progression became a reason for leaving.
 
 Of 456 new entry-level store hires, 104 resigned within 120 days. Of those 104, 41 cited career progression. It was the most common reason for leaving.
 
