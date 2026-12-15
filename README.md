@@ -16,6 +16,18 @@ Keep the store rota and pay reset. Test realistic job previews within recruitmen
 
 ![One-page summary of the policy comparison, new hire outcomes and two pilots](Wealdmere_2027.png)
 
+## Trace the headline numbers
+
+| Question | What to inspect | Method |
+|---|---|---|
+| How far did turnover fall? | [Policy estimates](results/policy_models.csv) | Poisson model with site and month effects, log staff-month exposure and site-clustered uncertainty. Includes three placebo splits and separate comparison groups. |
+| What could this mean for hiring? | [Workload](results/workload.csv) | Divide 551 exits by the model rate ratio and subtract 551. Apply replacement shares of 50%, 75% and 100% and observed external hiring volumes. |
+| When are new G1 hires most likely to resign? | [Monthly check](results/service_months.csv) | Sensitivity check using 30-day intervals. Include hires still at risk at the start with enough potential follow-up to observe the entire window. |
+| How precise are channel rates? | [Wilson intervals](results/channel_intervals.csv) | First-year exits per eligible hire with 95% binomial intervals. Applicant selection can differ by channel. |
+| How does career confidence relate to turnover? | [Retention checks](results/retention_checks.csv) | Store-level Pearson correlation with confidence limits and the annualised number of moves per G1 staff-year. |
+
+The analysis uses [evidence.py](evidence.py) for these calculations. Only three comparison sites were available. Confidence limits are approximate and placebo tests cannot establish parallel trends. The pay and hours share is a descriptive decomposition of the change in store rates.
+
 ## Reproduce the analysis
 
 Use Python 3.12. Download the nine original CSVs from Onyx Data and place them directly in `data/`. The raw files are excluded. The submission PNG is a fixed artwork preserved independently from the report build. The static report and aggregate tables can be read without them.
@@ -24,6 +36,7 @@ Use Python 3.12. Download the nine original CSVs from Onyx Data and place them d
 python -m pip install -r requirements.txt
 python -m playwright install chromium
 python analysis.py
+python -m unittest -v
 python build.py
 python render.py
 ```
@@ -33,6 +46,8 @@ python render.py
 - `build.py` combines aggregate charts with editorial text and fixed labels for this dataset. Review all labels and assertions before using a different release.
 - `render.py` exports the PDF and tests navigation and the store selector at two widths. Set CHROMIUM to override the Playwright executable.
 - `fonts/` includes Sofia Sans and Sofia Sans Condensed and their licences.
+
+Run the tests directly on the published CSVs without the original dataset. To verify the calculations against raw data, regenerate the tables first.
 
 The report uses monthly job and location records for historical analysis. Annualised turnover counts voluntary departures per staff-year. The 120-day cohort uses G1 at hire. The wider 365-day cohort includes all store grades. Survey associations are ecological. Observational comparisons do not establish causal effects.
 
