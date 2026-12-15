@@ -1,0 +1,34 @@
+A reason to join.
+A reason to stay.
+
+Before I accept a retail job, I want to know what a busy Saturday will look like. Once I’m on the team, I want to know what I can learn and where it could take me.
+
+What surprised me in Wealdmere’s data was how quickly that second question came up.
+
+Of 456 new entry-level store hires, 104 resigned within 120 days. Of those 104, 41 cited career progression. It was the most common reason for leaving.
+
+For December’s DataDNA challenge, I analysed 33 months of workforce data from Wealdmere Group, a fictional UK retailer.
+
+After the rota and pay reset, annualised voluntary turnover fell from 41.8% to 24.4% in stores. Across three comparison sites, it fell from 27.3% to 25.9%. Store turnover had already begun to decline before rollout, so the size of the reset’s effect remains uncertain.
+
+I’d keep the reset and test two changes in 2027.
+
+1. Before joining, show the shift.
+
+Among 1,407 store hires, 55.6% of job-board hires resigned within a year, compared with 21.4% of staff referrals. Different channels may attract different applicants. What if every candidate could see what a colleague might tell a friend?
+
+I’d test a sample rota, pay details and a walkthrough of a busy Saturday against the usual advert within each channel. I’d track 120-day resignations and time to fill.
+
+2. After joining, show the next step.
+
+In June 2026, 53% of store respondents could see a future at Wealdmere. Over the 33 months, I found 46 moves from entry-level roles to team leader.
+
+I’d use those examples during onboarding, explain the skills each role requires and offer practice from month three. I’d compare career confidence, internal applications and resignations across matched stores.
+
+What did you learn in your first month at a job that made you want to stay?
+
+Analysis in Python with AI assistance.
+
+@OnyxData @SmartFramesUI @DataCareerJumpstart #dataDNA
+
+Synthetic data, DataDNA December 2026 challenge.
